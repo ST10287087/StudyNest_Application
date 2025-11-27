@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/pomodoroFragment"
+        android:icon="@drawable/ic_pomodoro"
+        android:title="Pomodoro" />
+
+    <item
+        android:id="@+id/viewNotesFragment"
+        android:icon="@drawable/ic_notes"
+        android:title="Notes" />
+
+    <item
+        android:id="@+id/menuFragment"
+        android:icon="@drawable/home"
+        android:title="Menu" />
+
+    <item
+        android:id="@+id/calenderFragment"
+        android:icon="@drawable/ic_study_planner"
+        android:title="Planner" />
+
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="Settings" />
+
+</menu>

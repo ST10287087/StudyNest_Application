@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "480376490745",
+    "project_id": "pomodoroapp-661cd",
+    "storage_bucket": "pomodoroapp-661cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480376490745:android:6be633a344ae417c5f7028",
+        "android_client_info": {
+          "package_name": "student.projects.studynest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "480376490745-e3dms43dcr0unv3k86jbvtjbonnp6ibs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "student.projects.studynest",
+            "certificate_hash": "39b678838545daf1e1fc37d03a95f2403441536c"
+          }
+        },
+        {
+          "client_id": "480376490745-s6dt2qrs2j7ofmeudma077d9v6ufn8uo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGlGQTTZvfQEV6nuRfhZgikdd-geD7P20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "480376490745-s6dt2qrs2j7ofmeudma077d9v6ufn8uo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

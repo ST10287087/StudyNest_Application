@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/menuFragment">
+
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="student.projects.studynest.MenuFragment"
+        android:label="fragment_menu"
+        tools:layout="@layout/fragment_menu" >
+        <action
+            android:id="@+id/action_menuFragment_to_viewNotesFragment"
+            app:destination="@id/viewNotesFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_calenderFragment"
+            app:destination="@id/calenderFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_pomodoroFragment"
+            app:destination="@id/pomodoroFragment" />
+
+        <action
+            android:id="@+id/action_menuFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+
+        <action
+            android:id="@+id/action_menuFragment_to_analyticsFragment"
+            app:destination="@id/analyticsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/viewNotesFragment"
+        android:name="student.projects.studynest.ViewNotesFragment"
+        android:label="fragment_view_notes"
+        tools:layout="@layout/fragment_view_notes" >
+        <action
+            android:id="@+id/action_viewNotesFragment_to_addNoteFragment"
+            app:destination="@id/addNoteFragment" />
+        <action
+            android:id="@+id/action_viewNotesFragment_to_editNoteFragment"
+            app:destination="@id/editNoteFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addNoteFragment"
+        android:name="student.projects.studynest.AddNoteFragment"
+        android:label="fragment_add_note"
+        tools:layout="@layout/fragment_add_note" />
+
+    <fragment
+        android:id="@+id/editNoteFragment"
+        android:name="student.projects.studynest.EditNoteFragment"
+        android:label="fragment_edit_note"
+        tools:layout="@layout/fragment_edit_note" >
+        <argument
+            android:name="note_id"
+            app:argType="string"
+            app:nullable="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/calenderFragment"
+        android:name="student.projects.studynest.CalenderFragment"
+        android:label="CalenderFragment"
+        tools:layout="@layout/fragment_calender">
+        <action
+            android:id="@+id/action_calenderFragment_to_addStudySessionFragment"
+            app:destination="@id/addStudySessionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addStudySessionFragment"
+        android:name="student.projects.studynest.AddStudySessionFragment"
+        android:label="AddStudySessionFragment"
+        tools:layout="@layout/fragment_add_study_session" />
+
+    <fragment
+        android:id="@+id/pomodoroFragment"
+        android:name="student.projects.studynest.PomodoroFragment"
+        android:label="fragment_pomodoro"
+        tools:layout="@layout/fragment_pomodoro" />
+
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="student.projects.studynest.SettingsFragment"
+        android:label="SettingsFragment"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/analyticsFragment"
+        android:name="student.projects.studynest.AnalyticsFragment"
+        android:label="Analytics"
+        tools:layout="@layout/fragment_analytics" />
+
+</navigation>
